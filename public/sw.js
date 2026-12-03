@@ -1,4 +1,4 @@
-const CACHE_NAME = "codec-in cinema-v1".replace(" ", "-");
+const CACHE_NAME = "zy-plus-v1";
 const APP_SHELL = "./";
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.add(APP_SHELL)));
