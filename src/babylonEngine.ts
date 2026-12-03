@@ -91,7 +91,7 @@ export class BabylonSceneRenderer {
       });
       this.scene = new Scene(this.engine);
       this.scene.clearColor = new Color4(0,0,0,0);
-      this.camera = new ArcRotateCamera("codecinema-camera",-Math.PI/2,Math.PI/2.4,10,Vector3.Zero(),this.scene);
+      this.camera = new ArcRotateCamera("zyplus-camera",-Math.PI/2,Math.PI/2.4,10,Vector3.Zero(),this.scene);
       this.camera.minZ = .01;
       this.camera.maxZ = 1000;
       this.camera.fov = 45 * Math.PI / 180;
@@ -102,7 +102,7 @@ export class BabylonSceneRenderer {
       this.engine = null;
       this.scene = null;
       this.camera = null;
-      throw new Error("CODECINEMA Babylon.js renderer could not initialize WebGL. Try Chrome, close heavy tabs, and reload the studio. " + String(error));
+      throw new Error("ZY+ Babylon.js renderer could not initialize WebGL. Try Chrome, close heavy tabs, and reload the studio. " + String(error));
     }
   }
 
@@ -233,7 +233,7 @@ export class BabylonSceneRenderer {
           for (const imported of result.meshes) {
             if (imported !== entry!.root) imported.parent = entry!.root;
           }
-        }).catch(error => console.warn("CODECINEMA Babylon model load failed:",error));
+        }).catch(error => console.warn("ZY+ Babylon model load failed:",error));
       }
       entry.root.position.copyFrom(vec(spec.position));
       entry.root.rotation.copyFrom(vec(spec.rotation));
