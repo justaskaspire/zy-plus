@@ -1,4 +1,4 @@
-// CODECINEMA — TikTok short: YOUR BRAIN AT 2 AM
+// ZY+ — TikTok short: YOUR BRAIN AT 2 AM
 // 25 seconds | vertical 9:16 | 720p | 30 FPS | 540p/720p export profile
 // Canvas 2D + built-in character2D helper. No external assets or paid APIs.
 // Recommended project settings: 9:16, 25s, 30 FPS, 720p, Vertical Social profile.

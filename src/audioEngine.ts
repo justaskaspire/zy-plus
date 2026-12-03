@@ -1,5 +1,5 @@
 /**
- * CODECINEMA Web Audio engine.
+ * ZY+ Web Audio engine.
  * Decodes local audio and builds an export-ready AudioBuffer with timeline fades.
  * All processing stays on-device; no media is uploaded.
  */

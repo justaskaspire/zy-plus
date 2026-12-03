@@ -1,4 +1,4 @@
-# CODECINEMA Changelog
+# ZY+ Changelog
 
 ## 1.1.0 — Advanced Engine Suite (stable release)
 - Added deterministic 2D character motion and facial-expression drawing helpers.
@@ -87,7 +87,7 @@
 
 ## 1.2.0 — Babylon.js 3D backend
 
-- Switch the default `api.render3D` renderer from Three.js to Babylon.js while preserving the public CODECINEMA scripting API.
+- Switch the default `api.render3D` renderer from Three.js to Babylon.js while preserving the public ZY+ scripting API.
 - Add Babylon.js core and glTF loader as bundled dependencies.
 - Retain the existing Three.js implementation in `src/threeEngine.ts` as a reference/rollback path.
 - Keep Canvas 2D compositing, scene layers, animation tracks and local WebCodecs export unchanged.

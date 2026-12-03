@@ -327,7 +327,7 @@ footer{height:38px}
 .shape-outline-controls input[type=color]{width:100%;height:34px;border:1px solid #344052;background:#111722;padding:2px}
 
 
-/* CODECINEMA minimal code-to-video studio — premium responsive interface */
+/* ZY+ minimal code-to-video studio — premium responsive interface */
 .cc-app{--cc-bg:#080b12;--cc-panel:#101622;--cc-line:rgba(167,185,211,.13);--cc-muted:#8290a5;--cc-text:#f3f6fb;--cc-accent:#a8f06a;min-height:100dvh;background:radial-gradient(ellipse at 48% -18%,rgba(93,119,173,.17),transparent 42%),var(--cc-bg);color:var(--cc-text);font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;padding:0 clamp(14px,3vw,42px);display:flex;flex-direction:column}
 .cc-header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--cc-line);flex:0 0 auto}
 .cc-brand{display:flex;align-items:center;gap:11px;color:var(--cc-text);text-decoration:none}

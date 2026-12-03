@@ -46,7 +46,7 @@ export class ThreeSceneRenderer{
    const r=new THREE.WebGLRenderer({alpha:true,antialias:false,powerPreference:"low-power",preserveDrawingBuffer:true});
    r.setPixelRatio(1);r.outputColorSpace=THREE.SRGBColorSpace;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.15;
    r.setClearColor(0,0);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;this.renderer=r;return r;
-  }catch{throw new Error("CODECINEMA 3D needs WebGL. Try the latest Chrome, close heavy tabs, and reload the studio.");}
+  }catch{throw new Error("ZY+ 3D needs WebGL. Try the latest Chrome, close heavy tabs, and reload the studio.");}
  }
  private geometry(s:ThreeObjectSpec):THREE.BufferGeometry{
   const n=Math.max(6,Math.min(64,Math.floor(s.segments??24)));
@@ -91,7 +91,7 @@ export class ThreeSceneRenderer{
    active.add(s.id);let e=this.models.get(s.id);
    if(!e||e.url!==s.url){
     if(e)this.scene.remove(e.group);const group=new THREE.Group();this.scene.add(group);e={group,url:s.url!};this.models.set(s.id,e);
-    const current=e;void this.loadModel(s.url!).then(source=>{if(this.models.get(s.id)!==current)return;const clone=source.clone(true);clone.traverse(n=>{if(n instanceof THREE.Mesh){n.castShadow=shadows;n.receiveShadow=shadows;}});current.group.add(clone);}).catch(err=>console.warn("CODECINEMA model load failed:",err));
+    const current=e;void this.loadModel(s.url!).then(source=>{if(this.models.get(s.id)!==current)return;const clone=source.clone(true);clone.traverse(n=>{if(n instanceof THREE.Mesh){n.castShadow=shadows;n.receiveShadow=shadows;}});current.group.add(clone);}).catch(err=>console.warn("ZY+ model load failed:",err));
    }
    e.group.position.set(...(s.position??[0,0,0]));e.group.rotation.set(...(s.rotation??[0,0,0]));e.group.scale.set(...(s.scale??[1,1,1]));e.group.visible=s.visible!==false;
   }
@@ -117,7 +117,7 @@ export class ThreeSceneRenderer{
  private updateEnvironment(url?:string){
   if(!url){this.scene.environment=null;if(this.environmentTexture)this.environmentTexture.dispose();this.environmentTexture=null;this.environmentUrl="";return;}
   if(url===this.environmentUrl)return;this.environmentUrl=url;
-  new THREE.TextureLoader().load(url,tex=>{if(this.environmentUrl!==url){tex.dispose();return;}tex.mapping=THREE.EquirectangularReflectionMapping;tex.colorSpace=THREE.SRGBColorSpace;if(this.environmentTexture)this.environmentTexture.dispose();this.environmentTexture=tex;this.scene.environment=tex;this.scene.background=tex;},undefined,e=>console.warn("CODECINEMA environment load failed:",e));
+  new THREE.TextureLoader().load(url,tex=>{if(this.environmentUrl!==url){tex.dispose();return;}tex.mapping=THREE.EquirectangularReflectionMapping;tex.colorSpace=THREE.SRGBColorSpace;if(this.environmentTexture)this.environmentTexture.dispose();this.environmentTexture=tex;this.scene.environment=tex;this.scene.background=tex;},undefined,e=>console.warn("ZY+ environment load failed:",e));
  }
  private updateLights(specs:ThreeLightSpec[],shadows:boolean){
   const active=new Set<string>();

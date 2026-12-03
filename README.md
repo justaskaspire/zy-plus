@@ -1,12 +1,12 @@
-# CODECINEMA
+# ZY+
 
 **Stable release: v1.2.0** — a free, browser-based, code-driven video studio built with React, TypeScript, Canvas 2D and Babylon.js/WebGL.
 
-CODECINEMA combines a JavaScript frame editor with visual 2D/3D scene tools, keyframe animation, typography, lighting, particles, local audio mixing and browser-based video export. Projects stay in your browser unless you choose to export or share a project file.
+ZY+ combines a JavaScript frame editor with visual 2D/3D scene tools, keyframe animation, typography, lighting, particles, local audio mixing and browser-based video export. Projects stay in your browser unless you choose to export or share a project file.
 
 
 ## How it works
-Write JavaScript that draws a frame. CODECINEMA calls your script once for every frame and provides:
+Write JavaScript that draws a frame. ZY+ calls your script once for every frame and provides:
 - `ctx`: Canvas 2D drawing context
 - `t`: current video time in seconds
 - `w` and `h`: output dimensions in pixels

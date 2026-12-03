@@ -1,4 +1,4 @@
-// CODECINEMA 3D PRO — 20-second feature test
+// ZY+ 3D PRO — 20-second feature test
 // Paste into the editor, then tap RUN & PREVIEW.
 // Replace the optional GLB/environment URLs with CORS-enabled URLs you control.
 
@@ -61,4 +61,4 @@ ctx.font="500 "+(Math.min(w,h)*.021)+"px Arial";
 ctx.fillText("CAMERA KEYFRAMES  •  LIGHT  •  PARTICLES  •  DEPTH",w/2,h*.19);
 ctx.restore();
 ctx.fillStyle="rgba(255,255,255,.48)";ctx.font="12px monospace";
-ctx.fillText("CODECINEMA 3D PRO / v0.21",24,h-28);
+ctx.fillText("ZY+ 3D PRO / v0.21",24,h-28);

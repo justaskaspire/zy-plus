@@ -2,7 +2,7 @@ import { gsap } from "gsap";
 import { drawSvgPath } from "./svgEngine";
 
 /**
- * CODECINEMA Advanced Engine Suite
+ * ZY+ Advanced Engine Suite
  * Deterministic helpers designed to work at any preview/export frame time.
  * No external runtime dependencies; safe for mobile browsers.
  */

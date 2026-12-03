@@ -245,6 +245,6 @@ const audioLevel=audioCues.reduce((sum,c)=>sum+c.gain,0);
 ctx.save();ctx.globalAlpha=.35+audioLevel*.25;ctx.fillStyle="#fff";
 ctx.fillRect(w*.08,h*.94,w*.84*clamp(audioLevel/1.5),3);ctx.restore();
 ctx.fillStyle="rgba(255,255,255,.55)";ctx.font="12px monospace";ctx.textAlign="left";
-ctx.fillText("NEON CHAOS  /  CODECINEMA",w*.06,h*.975);
+ctx.fillText("NEON CHAOS  /  ZY+",w*.06,h*.975);
 ctx.textAlign="right";ctx.fillText(t.toFixed(2)+"s",w*.94,h*.975);
 finishLook();
