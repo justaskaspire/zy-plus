@@ -1,17 +1,17 @@
 {
-  "id": "/CODECINEMA/",
-  "name": "CODECINEMA — Code-Driven Motion Studio",
-  "short_name": "CODECINEMA",
+  "id": "/zy-plus/",
+  "name": "ZY+ — Creative Code Studio",
+  "short_name": "ZY+",
   "description": "Create and render motion graphics with JavaScript. Runs locally in your browser.",
-  "start_url": "/CODECINEMA/",
-  "scope": "/CODECINEMA/",
+  "start_url": "/zy-plus/",
+  "scope": "/zy-plus/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#080b12",
   "theme_color": "#080b12",
   "categories": ["design", "video", "productivity"],
   "icons": [
-    { "src": "/CODECINEMA/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/CODECINEMA/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/zy-plus/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/zy-plus/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
