@@ -1,4 +1,4 @@
-// CODECINEMA v0.22 — 3D ANIMATION DIRECTOR
+// ZY+ v0.22 — 3D ANIMATION DIRECTOR
 // Test keyframe tracks, easing, vector animation, camera moves and orbit paths.
 // Paste into the editor or load this file as a script.
 
