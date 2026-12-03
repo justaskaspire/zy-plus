@@ -674,7 +674,7 @@ function scriptError(error: unknown): string {
   const message = error instanceof Error ? error.message : String(error || "Unknown script error");
   if (/&lt;|&gt;|&amp;|&#91;|&#93;|\\\*/i.test(message)) return "Your code may contain HTML-escaped symbols. Use real JavaScript characters (<, >, &, [, ], *) and paste the raw code.";
   const stack = error instanceof Error ? error.stack || "" : "";
-  const location = stack.match(/undefined-user-script:(\d+):(\d+)/);
+  const location = stack.match(/codec-cinema-user-script:(\d+):(\d+)/);
   if (location) return `Line ${location[1]}, column ${location[2]}: ${message}`;
   return message;
 }
@@ -989,7 +989,7 @@ export default function App() {
     if (/&lt;|&gt;|&amp;|&#91;|&#93;|\\\*/i.test(source)) {
       throw new Error("This code appears HTML-escaped. Replace &lt; with <, &gt; with >, &amp; with &, &#91; with [, &#93; with ], and \\* with * — or ask for raw JavaScript.");
     }
-    return new Function("ctx", "t", "w", "h", "api", source + "\n//# sourceURL=undefined-user-script") as RenderFunction;
+    return new Function("ctx", "t", "w", "h", "api", source + "\n//# sourceURL=codec-cinema-user-script") as RenderFunction;
   }, []);
 
   const drawFrame = useCallback((time: number) => {
@@ -1100,7 +1100,7 @@ export default function App() {
         if (!blob) { setError("The current frame could not be saved as PNG."); return; }
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
-        const safeName = (projectName.trim() || "undefined").replace(/[^a-z0-9-_]+/gi,"-").replace(/-+/g,"-").replace(/^-|-$/g,"");
+        const safeName = (projectName.trim() || "zy-plus").replace(/[^a-z0-9-_]+/gi,"-").replace(/-+/g,"-").replace(/^-|-$/g,"");
         link.href = url; link.download = safeName + "-" + elapsedRef.current.toFixed(2) + "s.png";
         link.click(); window.setTimeout(() => URL.revokeObjectURL(url), 2500);
         setStatus("FRAME PNG SAVED");
@@ -1173,7 +1173,7 @@ export default function App() {
       cancelExportRef.current = false;
     }
   };
-  const safeFileName = (name: string) => (name.trim() || "undefined").replace(/[^a-z0-9-_]+/gi, "-").replace(/-+/g, "-").replace(/^-|-$/g, "").toLowerCase() || "undefined";
+  const safeFileName = (name: string) => (name.trim() || "zy-plus").replace(/[^a-z0-9-_]+/gi, "-").replace(/-+/g, "-").replace(/^-|-$/g, "").toLowerCase() || "zy-plus";
   const downloadBlob = (blob: Blob, filename: string) => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
