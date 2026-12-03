@@ -1,4 +1,4 @@
-name: Deploy CODECINEMA to GitHub Pages
+name: Deploy ZY+ to GitHub Pages
 
 on:
   push:
