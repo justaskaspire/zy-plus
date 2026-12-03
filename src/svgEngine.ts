@@ -1,5 +1,5 @@
 /**
- * CODECINEMA SVG path renderer.
+ * ZY+ SVG path renderer.
  * Draws SVG path data as native vector paths on the existing Canvas 2D surface.
  * This keeps frame rendering synchronous and deterministic for preview/export.
  */
